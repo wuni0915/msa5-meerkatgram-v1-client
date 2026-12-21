@@ -20,7 +20,7 @@ const logout = () => {
   try {
     await myAxios.post('/api/auth/logout');
   } catch(error){
-
+    
   }
   authStore.clearAuthStore();
 }
