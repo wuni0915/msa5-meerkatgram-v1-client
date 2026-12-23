@@ -1,7 +1,10 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import Header from './components/Header.vue';
+import UserInfo from './components/UserInfo.vue';
 </script>
 
 <template>
-  <HelloWorld />
+  <Header/>
+  <UserInfo/>
+  <RouterView></RouterView>
 </template>
